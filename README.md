@@ -4,7 +4,7 @@ Alegreya is a serif typeface for literature, by Juan Pablo del Peral at Huerta T
 
 Scripts: Latin, Greek, and Cyrillic.
 
-Styles: Regular, medium, semibold, bold, extrabold, and black, each upright and italic, and each also in small capitals.
+Styles: Regular, medium, semibold, bold, extrabold, and black, each upright and italic. Small capitals in regular, medium, bold, extrabold, and black, each upright and italic.
 
 Add it to a project:
 
